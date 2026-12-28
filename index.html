@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="منصة إنشاء السيرة الذاتية العربية ونشرها برابط خاص">
+  <title>سيرتي | منشئ السيرة الذاتية</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="brand-mark">&lt;/&gt;</span><div><strong>سيرتي</strong><small>منصة إنشاء السيرة الذاتية</small></div></div>
+  <div class="top-actions">
+    <button class="btn btn-light" id="shareBtn">إنشاء رابط خاص</button>
+    <button class="btn btn-primary" id="printBtn">تحميل PDF / طباعة</button>
+  </div>
+</header>
+
+<main class="layout">
+  <section class="panel editor">
+    <div class="section-heading">
+      <div><span class="eyebrow">لوحة التحرير</span><h1>بيانات السيرة الذاتية</h1></div>
+      <span class="live-badge">● معاينة مباشرة</span>
+    </div>
+
+    <div class="form-grid">
+      <label>الاسم الكامل<input id="name"></label>
+      <label>المسمى المهني<input id="job"></label>
+      <label>البريد الإلكتروني<input id="email" type="email"></label>
+      <label>رقم الهاتف<input id="phone"></label>
+      <label class="full">مكان الإقامة<input id="location"></label>
+      <label class="full">الملخص المهني<textarea id="summary" rows="5"></textarea></label>
+      <label class="full">المؤهلات العلمية<textarea id="education" rows="4"></textarea></label>
+      <label class="full">المهارات التقنية<textarea id="skills" rows="5"></textarea></label>
+      <label class="full">الخبرات المهنية<textarea id="experience" rows="4"></textarea></label>
+      <label class="full">المشاريع<textarea id="projects" rows="5"></textarea></label>
+      <label class="full">الشهادات والدورات<textarea id="certificates" rows="4"></textarea></label>
+      <label class="full">اللغات<textarea id="languages" rows="2"></textarea></label>
+      <label class="full">الأهداف المهنية<textarea id="goals" rows="3"></textarea></label>
+    </div>
+
+    <div class="form-actions">
+      <button class="btn btn-primary" id="saveBtn">حفظ التعديلات</button>
+      <button class="btn btn-outline" id="resetBtn">استعادة البيانات الافتراضية</button>
+    </div>
+    <p class="hint">تُحفظ التعديلات في هذا المتصفح. استخدم «إنشاء رابط خاص» لمشاركة نسخة من السيرة.</p>
+  </section>
+
+  <section class="panel preview-panel">
+    <div class="preview-title"><span class="eyebrow">معاينة المستند</span><span class="paper-label">CV / PDF</span></div>
+    <article id="resume" class="resume">
+      <div class="resume-head">
+        <div class="avatar">ع</div>
+        <div class="identity"><h2 id="p-name"></h2><h3 id="p-job"></h3><p id="p-contact"></p></div>
+      </div>
+      <div class="resume-body">
+        <section><h4>الملخص المهني</h4><p id="p-summary"></p></section>
+        <section><h4>المؤهلات العلمية</h4><p id="p-education"></p></section>
+        <section><h4>المهارات التقنية</h4><p id="p-skills"></p></section>
+        <section><h4>الخبرات المهنية</h4><p id="p-experience"></p></section>
+        <section><h4>المشاريع</h4><p id="p-projects"></p></section>
+        <section><h4>الشهادات والدورات</h4><p id="p-certificates"></p></section>
+        <section><h4>اللغات</h4><p id="p-languages"></p></section>
+        <section><h4>الأهداف المهنية</h4><p id="p-goals"></p></section>
+      </div>
+      <div class="resume-foot">السيرة الذاتية المهنية · <span id="p-name-foot"></span></div>
+    </article>
+  </section>
+</main>
+
+<div class="modal-backdrop" id="shareModal" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close" id="closeModal" aria-label="إغلاق">×</button>
+    <span class="eyebrow">مشاركة السيرة الذاتية</span>
+    <h2 id="modalTitle">رابطك الخاص جاهز</h2>
+    <p>انسخ الرابط وأرسله لمن تريد. من يملك الرابط يستطيع مشاهدة نسخة السيرة التي أنشأتها.</p>
+    <div class="copy-row"><input id="shareLink" readonly><button class="btn btn-primary" id="copyBtn">نسخ الرابط</button></div>
+    <p class="security-note">تنبيه الخصوصية: هذا رابط غير مُدرج وليس محمياً بكلمة مرور؛ لا تضع فيه بيانات حساسة. إلغاء مشاركة الرابط يتم بالتوقف عن استخدامه وإنشاء رابط جديد بعد تعديل البيانات، لكن النسخ القديمة قد تبقى لدى من استلمها.</p>
+  </div>
+</div>
+
+<footer>© 2026 سيرتي — أنشئ سيرتك المهنية وشاركها بسهولة</footer>
+<script src="script.js"></script>
+</body>
+</html>
